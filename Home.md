@@ -24,5 +24,9 @@
 5. Show user how much money has been collected and remains in the fund
 6. View or notification for transaction history of system
 
+## What is success?
+1. 100 people contribute $27 to the DAP.
+
+
 # Stretch
 1. Directions to the party
