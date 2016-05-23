@@ -28,5 +28,5 @@
 1. 100 people contribute $27 to the DAP.
 
 
-# Stretch
+## Stretch
 1. Directions to the party
